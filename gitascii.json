@@ -149,8 +149,8 @@
       "widgetId": "codeweb-showcase-cards",
       "name": "Codeweb-showcase-cards Widget",
       "position": {
-        "x": 48,
-        "y": 976
+        "x": 52,
+        "y": 1008
       },
       "size": {
         "width": 720,
@@ -211,7 +211,7 @@
   "templateId": "rugbedbugg",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797871458946_h8tyt",
-    "updatedAt": "2026-12-21T16:44:22.639Z"
+    "revision": "rev_1797871530215_qeix2",
+    "updatedAt": "2026-12-21T16:45:34.624Z"
   }
 }
