@@ -68,7 +68,7 @@
       "name": "Terminal-info Widget",
       "position": {
         "x": 40,
-        "y": 420
+        "y": 422
       },
       "size": {
         "width": 728,
@@ -111,7 +111,7 @@
   "templateId": "rugbedbugg",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797874706335_m11bo",
-    "updatedAt": "2026-12-21T17:38:33.947Z"
+    "revision": "rev_1797874773658_hux74",
+    "updatedAt": "2026-12-21T17:39:37.067Z"
   }
 }
