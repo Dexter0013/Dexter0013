@@ -11,7 +11,7 @@
       },
       "size": {
         "width": 800,
-        "height": 760
+        "height": 744
       },
       "config": {
         "borderColor": "#0d1117",
@@ -35,8 +35,8 @@
       "widgetId": "surveillance-header",
       "name": "Surveillance-header Widget",
       "position": {
-        "x": 48,
-        "y": 20
+        "x": 40,
+        "y": 28
       },
       "size": {
         "width": 704,
@@ -67,11 +67,11 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 34,
-        "y": 412
+        "x": 40,
+        "y": 420
       },
       "size": {
-        "width": 764,
+        "width": 728,
         "height": 256
       },
       "config": {
@@ -111,7 +111,7 @@
   "templateId": "rugbedbugg",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797873976698_r6kjo",
-    "updatedAt": "2026-12-21T17:26:21.197Z"
+    "revision": "rev_1797874706335_m11bo",
+    "updatedAt": "2026-12-21T17:38:33.947Z"
   }
 }
