@@ -11,7 +11,7 @@
       },
       "size": {
         "width": 800,
-        "height": 1346
+        "height": 1248
       },
       "config": {
         "borderColor": "#0d1117",
@@ -34,7 +34,7 @@
       "widgetId": "surveillance-header",
       "name": "Surveillance-header Widget",
       "position": {
-        "x": 44,
+        "x": 40,
         "y": 24
       },
       "size": {
@@ -66,7 +66,7 @@
       "widgetId": "premium-ascii-dev-score",
       "name": "Premium-ascii-dev-score Widget",
       "position": {
-        "x": 32,
+        "x": 20,
         "y": 600
       },
       "size": {
@@ -124,7 +124,7 @@
       "widgetId": "premium-ascii-insights",
       "name": "Premium-ascii-insights Widget",
       "position": {
-        "x": 424,
+        "x": 410,
         "y": 624
       },
       "size": {
@@ -149,8 +149,8 @@
       "widgetId": "codeweb-showcase-cards",
       "name": "Codeweb-showcase-cards Widget",
       "position": {
-        "x": 52,
-        "y": 1008
+        "x": 48,
+        "y": 960
       },
       "size": {
         "width": 720,
@@ -320,7 +320,7 @@
   "templateId": "rugbedbugg",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797872501603_5k01g",
-    "updatedAt": "2026-12-21T17:01:45.427Z"
+    "revision": "rev_1797872628081_jqcxz",
+    "updatedAt": "2026-12-21T17:03:52.373Z"
   }
 }
